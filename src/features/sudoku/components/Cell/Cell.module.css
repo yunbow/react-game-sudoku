@@ -1,0 +1,57 @@
+.cell {
+  background-color: var(--color-card);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.cell:nth-child(3n) {
+  border-right: 2px solid var(--color-foreground);
+}
+
+.cell:nth-child(9n) {
+  border-right: none;
+}
+
+.cell.given {
+  background-color: var(--color-muted);
+  color: var(--color-foreground);
+}
+
+.cell.selected {
+  background-color: var(--color-accent);
+}
+
+.cell.highlighted {
+  background-color: var(--color-secondary);
+}
+
+.cell.error {
+  color: var(--color-destructive);
+}
+
+.cell.correct {
+  color: var(--color-primary);
+}
+
+.notesContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  width: 100%;
+  height: 100%;
+  font-size: 0.5rem;
+  color: var(--color-muted-foreground);
+}
+
+.note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

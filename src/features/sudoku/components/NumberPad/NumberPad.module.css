@@ -1,0 +1,12 @@
+.numberPad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.erase,
+.hint,
+.notes {
+  grid-column: span 1;
+}

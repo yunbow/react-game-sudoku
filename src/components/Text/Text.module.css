@@ -1,0 +1,36 @@
+.text {
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+.title {
+  text-align: center;
+  color: var(--color-foreground);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stat {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.message {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  min-height: 30px;
+  font-size: 1rem;
+}
+
+.modalTitle {
+  margin-bottom: 15px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.modalMessage {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}

@@ -1,0 +1,15 @@
+.sudokuBoard {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  grid-template-rows: repeat(9, 1fr);
+  gap: 1px;
+  background-color: var(--color-border);
+  border: 2px solid var(--color-foreground);
+  margin-bottom: 20px;
+  aspect-ratio: 1 / 1;
+}
+
+.cell:nth-child(n+19):nth-child(-n+27),
+.cell:nth-child(n+46):nth-child(-n+54) {
+  border-bottom: 2px solid var(--color-foreground);
+}
